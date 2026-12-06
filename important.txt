@@ -1,0 +1,6 @@
+Creation here 
+python -m venv venv
+Activate here
+venv\Scripts\activate
+
+ python -m pip install flask
